@@ -1,0 +1,40 @@
+{
+  "name": "journey-bible-server",
+  "version": "1.0.0",
+  "description": "Effect-TS GraphQL server for Journey Bible App with clean architecture",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --target bun",
+    "start": "bun src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "prepare": "effect-language-service patch",
+    "test": "bun test",
+    "test:watch": "bun test --watch"
+  },
+  "keywords": [
+    "effect",
+    "graphql",
+    "bible",
+    "clean-architecture"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@effect/platform": "^0.94.0",
+    "@effect/platform-bun": "^0.65.0",
+    "@graphql-tools/schema": "^10.0.0",
+    "@graphql-tools/utils": "^10.0.0",
+    "convex": "^1.31.2",
+    "effect": "^3.19.13",
+    "graphql": "^16.12.0",
+    "graphql-tag": "^2.12.6",
+    "graphql-yoga": "^5.18.0"
+  },
+  "devDependencies": {
+    "@effect/language-service": "^0.63.2",
+    "@types/bun": "^1.2.14",
+    "typescript": "^5.9.3"
+  }
+}
